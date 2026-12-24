@@ -2,7 +2,9 @@
 
 **Branch out. Chime in. Explore Boston together.**
 
-BostonHacks 2026 · Team Vibes · Track: **Boundless Boston**
+BostonHacks 2026 · TeamVibes  
+
+Track: **Boundless Boston**
 
 Boston is America's college city: 35+ campuses, a quarter-million students, and most of them never leave their bubble. BU stays on Comm Ave, Harvard stays in the Square, and the people who've lived here their whole lives rarely meet either. On top of that, "what should we do?" is its own kind of exhausting.
 
